@@ -93,12 +93,12 @@ export function HomeScreen(root, ctx) {
     inboxView = view;
     const count = ctx.state.health?.scenariosPerSession;
     const text = {
-      loading: { status: '', preview: '読み込んでいます…', cta: 'メッセージを開く' },
+      loading: { status: '', preview: '読み込んでいます…', cta: 'メールを開く' },
       new: {
         status: '新着',
         preview: count ? `新しい業務連絡が${count}件届いています` : '新しい業務連絡が届いています',
         badge: count ?? 'NEW',
-        cta: 'メッセージを開く',
+        cta: 'メールを開く',
       },
       waiting: { status: view.pending ? '確認中' : '返信待ち', preview: view.preview, badge: view.unread, cta: '続きを返信する' },
       finished: { status: '完了', preview: '本日の業務はここまで！学習結果を確認しよう', cta: '学習結果を見る' },
@@ -125,7 +125,7 @@ export function HomeScreen(root, ctx) {
         ),
         text.badge ? h('span', { class: 'badge', 'aria-label': `未読 ${text.badge}` }, String(text.badge)) : null,
       ),
-      h('span', { class: 'inbox__cta' }, icon('chat'), text.cta, icon('arrow', 'icon icon--sm')),
+      h('span', { class: 'inbox__cta' }, icon('mail'), text.cta, icon('arrow', 'icon icon--sm')),
     );
   }
 
