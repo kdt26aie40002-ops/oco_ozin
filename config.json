@@ -1,0 +1,25 @@
+{
+  "appName": "おこおじん",
+  "company": "株式会社ドタバタ商事",
+  "server": {
+    "host": "127.0.0.1",
+    "port": 3000
+  },
+  "ollama": {
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": "qwen3.5:9b",
+    "think": false,
+    "keepAlive": "30m",
+    "timeoutMs": 90000,
+    "options": {
+      "temperature": 0.5,
+      "top_p": 0.9,
+      "num_ctx": 4096,
+      "num_predict": 700
+    }
+  },
+  "learning": {
+    "scenariosPerSession": 3,
+    "maxInputLength": 200
+  }
+}
